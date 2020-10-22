@@ -1,6 +1,6 @@
 # **Welcome to the Mobile_Development wiki!**
 
-### This wiki is the main source of documentation for developers working with (or contributing to) the Mobile Development project. If this is your first time hearing about the Survival Challenge game, we recommend starting with the www.SurvivalChallenge.com/home website.
+This wiki is the main source of documentation for developers working with (or contributing to) the Mobile Development project. If this is your first time hearing about the Survival Challenge game, we recommend starting with the www.SurvivalChallenge.com/home website.
 
 * This is a chatbot written in es6 and vs6 for twilio and testing on the web. The important files are index.js and game.js.
 * To make changes in the game logic, please update game.js file.
